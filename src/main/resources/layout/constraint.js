@@ -1,5 +1,5 @@
 $(document).ready(function() {
-    $.fn.dataTableExt.afnFiltering.length = 0;
+    $.fn.dataTable.ext.search.length = 0;
 	var options = {
         lengthChange: false,
         ordering: true,

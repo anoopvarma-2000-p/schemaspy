@@ -1,5 +1,5 @@
 var filterBy = function(functionType) {
-    $.fn.dataTableExt.afnFiltering.length = 0;
+    $.fn.dataTable.ext.search.length = 0;
     $.fn.dataTable.ext.search.push(
         function( settings, data, dataIndex ) {
             var type = data[1]; // use data for the Type column
